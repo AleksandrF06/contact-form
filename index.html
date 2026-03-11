@@ -21,35 +21,35 @@
                     <div class="fields">
                         <div class="name">
                             <div class="first-name">
-                                <div class="title-block"><span class="title-text">First Name</span> <span class="star">*</span></div>
+                                <label for="user-name" class="title-block"><span class="title-text">First Name</span> <span class="star">*</span></label>
                                 <div class="text-field">
                                     <input type="text" name="name" id="user-name" class="text-field-1"> 
                                 </div>
                             </div>
                             <div class="last-name">
-                                <div class="title-block"><span class="title-text">Last Name</span> <span class="star">*</span></div>
+                                <label for="user-last-name" class="title-block"><span class="title-text">Last Name</span> <span class="star">*</span></label>
                                 <div class="text-field">          
                                     <input type="text" name="last-name" class="text-field-1">
                                 </div>
                             </div>
                         </div>
                         <div class="email-address">
-                            <div class="title-block"><span class="title-text">Email Address</span> <span class="star">*</span></div>
+                            <label for="email" class="title-block"><span class="title-text">Email Address</span> <span class="star">*</span></label>
                             <div class="text-field-email text-field">
                                 <input type="text" name="email" class="text-field-1">
                             </div>
                         </div>
                         <div class="contact-method">
-                            <div class="title-block title-block-con"><span class="title-text">Query Type</span> <span class="star">*</span></div>
+                            <label for="contact_method" class="title-block title-block-con"><span class="title-text">Query Type</span> <span class="star">*</span></label>
                             <div class="radio-selection-logic">
                                 <div class="radio-field"><input type="radio" name="radio-logic" value="General Enquiry" class="radio-circle"><div class="radio-text">General Enquiry</div></div>
                                 <div class="radio-field"><input type="radio" name="radio-logic" value="Support Request" class="radio-circle"><div class="radio-text">Support Request</div></div> 
                             </div>
                         </div>
                         <div class="message">
-                            <div class="title-block"><span class="title-text">Message</span> <span>*</span></div>
+                            <label for="message" class="title-block"><span class="title-text">Message</span> <span>*</span></label>
                             <div class="text-field text-field-message">
-                                <input type="text" name="message" class="text-field-1">
+                                <textarea type="text" name="message" class="text-field-2"></textarea>
                             </div>
                         </div>
                     </div>
@@ -58,7 +58,7 @@
                     <input type="checkbox" name="check" checked class="check"> I consent to being contacted by the team *
                 </div>
                 <div class="button">
-                    <input type="submit" name="knopka" value="Submit" class="submit">
+                    <input type="button" name="knopka" value="Submit" class="submit">
                 </div>
             </form>
         </div>

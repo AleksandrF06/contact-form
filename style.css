@@ -92,12 +92,20 @@ body{
 }
 .text-field-1 {
     width: 100%;
+    outline: none;
     border: none;
     height: 100%;
+}
+.text-field-2 {
+    width: 100%;
+    outline: none;
+    border: none;
+    height: 90%;
 }
 .text-field-message {
     height: 105px;
     width: 100%;
+    box-sizing: border-box;
 }
 
 .radio-selection-logic {
@@ -158,6 +166,7 @@ body{
 
 
 .button{
+    cursor: pointer;
     width: 656px;
     height: 59px;
     background-color: #0C7D69;
